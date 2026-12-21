@@ -1,6 +1,11 @@
 <h1 align="center">StudyPilot</h1>
 <h3 align="center">AI-Powered Study Dashboard</h3>
 
+> **Team project** — CMPE 280 (Web UI Design & Development), San José State University, Spring 2026.  
+> Original repository: [SriramLakumarapu/studypilot](https://github.com/SriramLakumarapu/studypilot). The full commit history and authorship of the original are preserved here.  
+> This copy is maintained by **[Suraj Gangwani](https://github.com/SurajGangwani0711)**.
+
+
 <p align="center">
   <em>Your AI-powered academic companion for smarter studying.</em>
 </p>
